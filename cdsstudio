@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Champaran Dijital Studio — CD Studio</title>
+  <meta name="description" content="Champaran Dijital Studio - Photography & Cinematography | Professional packages, portfolio, live offers" />
+  <style>
+    :root{--accent:#0b74de;--dark:#0b1b2b;--muted:#6b7280;--card:#fff;--glass: rgba(255,255,255,0.06)}
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans', 'Helvetica Neue', Arial}
+    body{margin:0;background:linear-gradient(180deg,#f6f9fc,#ffffff);color:#0f1724}
+    header{background:#ffffff;border-bottom:1px solid #e6eef8;position:sticky;top:0;z-index:40}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .brand{display:flex;gap:18px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#0b9df0);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav{margin-left:auto}
+    nav a{margin-left:18px;text-decoration:none;color:var(--dark);font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:40px 0}
+    .hero h1{font-size:32px;margin:0 0 8px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-ghost{background:transparent;border:1px solid #e6eef8}
+
+    .info-card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(11,20,30,0.06)}
+    .ticker{font-weight:700;color:#ef4444}
+
+    /* Portfolio */
+    .portfolio{padding:28px 0}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+    .thumb{height:160px;border-radius:10px;background:#ddd;overflow:hidden}
+    .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+
+    /* Pricing */
+    .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;padding:28px 0}
+    .card{background:linear-gradient(180deg,#fff,#fbfdff);padding:18px;border-radius:12px;border:1px solid #e9f2ff}
+    .price{font-size:24px;font-weight:800;margin:6px 0}
+    .meta{color:var(--muted);font-size:14px}
+    .features{margin-top:10px}
+    .feature{display:flex;justify-content:space-between;padding:6px 0;border-top:1px dashed #f0f6ff}
+
+    /* Contact */
+    footer{padding:24px 0;border-top:1px solid #eef3fb;margin-top:24px}
+    .contact-row{display:flex;gap:18px;flex-wrap:wrap}
+
+    /* Responsive */
+    @media (max-width:880px){.hero{grid-template-columns:1fr;}.hero img{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">CD</div>
+        <div>
+          <div style="font-weight:800">Champaran Dijital Studio</div>
+          <div style="font-size:13px;color:var(--muted)">Photography & Cinematography</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <div style="display:flex;gap:10px;align-items:center;margin-bottom:10px">
+          <div style="background:#fff;padding:8px;border-radius:8px;border:1px solid #eef6ff">Professional</div>
+          <div style="color:var(--muted);font-size:13px">Studio / On-location shoots — भारत</div>
+        </div>
+        <h1>Champaran Dijital Studio — यादगार फ़ोटो और सिनेमा</h1>
+        <p>हम professional photographers और cinematographers हैं — weddings, events, corporate & ads. नीचे हमारे पैकेज और पोर्टफोलियो देखें।</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="mailto:champrandijitalstudio@gmail.com">बुकिंग भेजें</a>
+          <a class="btn btn-ghost" href="tel:+917042303718">कॉल करें: 7042303718</a>
+        </div>
+
+        <div style="margin-top:16px" class="info-card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:13px;color:var(--muted)">Live offers</div>
+              <div id="offerText" class="ticker">Loading offers...</div>
+            </div>
+            <div style="text-align:right">
+              <div style="font-size:12px;color:var(--muted)">Email</div>
+              <div style="font-weight:700">champrandijitalstudio@gmail.com</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="info-card">
+          <h3 style="margin:6px 0">Quick contact</h3>
+          <div class="meta">Phone 1: <a href="tel:+917042303718">7042303718</a></div>
+          <div class="meta">Phone 2: <a href="tel:+918674873771">8674873771</a></div>
+          <div style="margin-top:12px">
+            <a class="btn btn-primary" href="https://wa.me/917042303718">WhatsApp Book</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <h2>Portfolio — कुछ चुने हुए काम</h2>
+      <p style="color:var(--muted)">नीचे दिए फोटो डेमो हैं — इन्हें अपनी वास्तविक तस्वीरों से बदलें।</p>
+      <div class="grid" id="portfolioGrid">
+        <!-- JS fills this with images -->
+      </div>
+    </section>
+
+    <section id="packages">
+      <h2>Packages</h2>
+      <p style="color:var(--muted)">चार तैयार पैकेज — आप बाद में कस्टमाइज़ कर सकते हैं।</p>
+      <div class="pricing">
+        <div class="card">
+          <div class="meta">Starter</div>
+          <div class="price">₹15,000</div>
+          <div class="meta">Photographers in team: <strong>3</strong></div>
+          <div class="features">
+            <div class="feature"><span>6 hours shoot</span><span>✔</span></div>
+            <div class="feature"><span>Basic editing</span><span>✔</span></div>
+            <div class="feature"><span>50 final images</span><span>✔</span></div>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-primary" onclick="startBooking('₹15,000','3')">Book ₹15k</button></div>
+        </div>
+
+        <div class="card">
+          <div class="meta">Standard</div>
+          <div class="price">₹25,000</div>
+          <div class="meta">Photographers in team: <strong>4</strong></div>
+          <div class="features">
+            <div class="feature"><span>8 hours shoot</span><span>✔</span></div>
+            <div class="feature"><span>Advanced editing</span><span>✔</span></div>
+            <div class="feature"><span>100 final images</span><span>✔</span></div>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-primary" onclick="startBooking('₹25,000','4')">Book ₹25k</button></div>
+        </div>
+
+        <div class="card">
+          <div class="meta">Premium</div>
+          <div class="price">₹35,000</div>
+          <div class="meta">Photographers in team: <strong>5</strong></div>
+          <div class="features">
+            <div class="feature"><span>Full-day</span><span>✔</span></div>
+            <div class="feature"><span>Color grading + edits</span><span>✔</span></div>
+            <div class="feature"><span>200 final images</span><span>✔</span></div>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-primary" onclick="startBooking('₹35,000','5')">Book ₹35k</button></div>
+        </div>
+
+        <div class="card">
+          <div class="meta">Cinematic</div>
+          <div class="price">₹55,000</div>
+          <div class="meta">Photographers + Cinematographers: <strong>6</strong></div>
+          <div class="features">
+            <div class="feature"><span>Full wedding coverage</span><span>✔</span></div>
+            <div class="feature"><span>Highlight film + full edit</span><span>✔</span></div>
+            <div class="feature"><span>Unlimited shoots</span><span>✔</span></div>
+          </div>
+          <div style="margin-top:12px"><button class="btn btn-primary" onclick="startBooking('₹55,000','6')">Book ₹55k</button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact us</h2>
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <form id="contactForm" class="card" onsubmit="submitForm(event)">
+            <label style="font-weight:700">Name</label><br>
+            <input id="name" required style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid #eef6ff" />
+            <label style="font-weight:700">Phone / WhatsApp</label><br>
+            <input id="phone" required style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid #eef6ff" />
+            <label style="font-weight:700">Message</label><br>
+            <textarea id="message" rows="4" style="width:100%;padding:8px;margin:6px 0;border-radius:8px;border:1px solid #eef6ff">Hello, I am interested in booking the ₹15,000 package.</textarea>
+            <div style="display:flex;gap:8px;margin-top:8px">
+              <button class="btn btn-primary" type="submit">Send message</button>
+              <a class="btn btn-ghost" href="mailto:champrandijitalstudio@gmail.com">Email us</a>
+            </div>
+          </form>
+        </div>
+
+        <div style="flex:1;min-width:240px">
+          <div class="info-card">
+            <div style="font-weight:800">Champaran Dijital Studio</div>
+            <div style="color:var(--muted);margin-top:6px">Email: champrandijitalstudio@gmail.com</div>
+            <div style="color:var(--muted);margin-top:6px">Phones: <a href="tel:+917042303718">7042303718</a>, <a href="tel:+918674873771">8674873771</a></div>
+            <div style="color:var(--muted);margin-top:10px;font-size:13px">Website (suggested): www.cdstudio.com</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center">
+        <div style="color:var(--muted)">© Champaran Dijital Studio</div>
+        <div style="color:var(--muted)">Designed for quick launch — customize images & text.</div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // Live offers rotation (like a small Flipkart-style ticker)
+    const offers = [
+      'Festive offer: 10% off on Premium & Cinematic packages — limited slots!',
+      'Book within 48 hours and get free highlight film (for ₹35k+)',
+      'Refer a friend: ₹2,000 cashback on booking',
+      'Weekend discount: Extra 5% on Saturday shoots'
+    ];
+    let oi = 0;
+    function rotateOffer(){
+      const el = document.getElementById('offerText');
+      el.textContent = offers[oi];
+      oi = (oi+1) % offers.length;
+    }
+    rotateOffer();
+    setInterval(rotateOffer,4000);
+
+    // Portfolio placeholders — replace the URLs with your real images when ready
+    const sample = [
+      'https://source.unsplash.com/800x600/?wedding,portrait',
+      'https://source.unsplash.com/800x600/?cinema,film',
+      'https://source.unsplash.com/800x600/?bride,groom',
+      'https://source.unsplash.com/800x600/?event,party',
+      'https://source.unsplash.com/800x600/?fashion,photoshoot',
+      'https://source.unsplash.com/800x600/?family,portrait'
+    ];
+    const grid = document.getElementById('portfolioGrid');
+    sample.forEach(url=>{
+      const d = document.createElement('div'); d.className='thumb';
+      const img = document.createElement('img'); img.src = url;
+      d.appendChild(img); grid.appendChild(d);
+    });
+
+    // Booking quick-open (prefills contact form message)
+    function startBooking(price, team){
+      document.getElementById('message').value = `Hello, I want to book the package ${price} (team size ${team}). Please call me.`;
+      window.location.hash = '#contact';
+      document.getElementById('name').focus();
+    }
+
+    // Simple form submit (sends mailto link) — replace with backend API later
+    function submitForm(e){
+      e.preventDefault();
+      const n = document.getElementById('name').value;
+      const p = document.getElementById('phone').value;
+      const msg = encodeURIComponent(document.getElementById('message').value + `\n\nContact: ${p}`);
+      const subject = encodeURIComponent('Booking request from ' + n);
+      window.location.href = `mailto:champrandijitalstudio@gmail.com?subject=${subject}&body=${msg}`;
+    }
+  </script>
+</body>
+</html>
